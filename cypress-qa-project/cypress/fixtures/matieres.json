@@ -1,0 +1,7 @@
+{
+  "matieres": [
+    { "id": 1, "nom": "Mathématiques", "coefficient": 4 },
+    { "id": 2, "nom": "Français", "coefficient": 4 },
+    { "id": 3, "nom": "Anglais", "coefficient": 2 }
+  ]
+}

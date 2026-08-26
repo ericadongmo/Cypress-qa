@@ -1,0 +1,13 @@
+{
+  "name": "qa-cypress-tests",
+  "version": "1.0.0",
+  "description": "Suite de tests end-to-end Cypress pour une application de gestion scolaire (modules Matieres, Notes, Moyennes, Periodes, Sequences, Evaluations).",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^15.0.0"
+  },
+  "license": "MIT"
+}
